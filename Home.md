@@ -1,4 +1,4 @@
-### Welcome to the Vector Helper Wiki!
+# Welcome to the Vector Helper Wiki!
 
 (hopefully) Everything in Vector Helper will be documented here
 
