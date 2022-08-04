@@ -1,3 +1,2 @@
-# List of Vector Helper entities
-
+# VectorHelper Entities
 Custom Holdable
